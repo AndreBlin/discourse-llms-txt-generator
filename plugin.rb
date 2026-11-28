@@ -3,8 +3,8 @@
 # name: discourse-llms-txt-generator
 # about: Automatically generates llms.txt and llms-full.txt for LLM optimization (GEO)
 # version: 1.2.0
-# authors: KakTak.net
-# url: https://github.com/kaktaknet/discourse-llms-txt-generator
+# authors: André Blin (Fork von KakTak.net)
+# url: https://github.com/AndreBlin/discourse-llms-txt-generator
 # required_version: 2.7.0
 
 enabled_site_setting :llms_txt_enabled
